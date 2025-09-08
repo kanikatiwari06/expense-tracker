@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   let totalAmount=calculateTotal()
 
   renderExpenses();
+  updateTotal(); 
 
   expenseForm.addEventListener('submit',(e)=>{
     e.preventDefault();
@@ -17,7 +18,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     
     if(name!="" && !isNaN(amount) && amount>0){
       const newExpense={
-        id: Date.now(),
+        id: Date.now(), 
         name,
         amount
       }
